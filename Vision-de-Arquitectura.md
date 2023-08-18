@@ -31,3 +31,11 @@ ABC es una empresa dedicada a la intermediación entre empresas que requieren ta
 
 * El esfuerzo necesario para ejecutar la fase de diseño de arquitectura del nuevo sistema es de 384  horas/ arquitecto. Se estima necesario 4 arquitectos
 * El esfuerzo necesario para construir la primera fase del nuevo sistema es de 384 horas/ desarrollador. Se estima necesario 4 desarrolladores
+
+## Modelo de contexto
+
+## Modelo de dominio
+
+## Modelo de componentes
+
+## Modelo de despliegue
