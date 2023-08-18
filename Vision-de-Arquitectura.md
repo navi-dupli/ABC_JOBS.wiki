@@ -1,0 +1,33 @@
+## Problema de negocio 
+ABC es una empresa dedicada a la intermediación entre empresas que requieren talento en tecnología y profesionales que deseen trabajar por proyectos de forma remota, ABC desea rediseñar y construir un nuevo sistema de gestión de intermediación que le permita convertirse en en uno de los 5 proveedores de recursos más importante en Latino América, ofreciendo servicios diferenciadores basados en tecnología de punta en los próximos cinco años.
+
+## Objetivos de los stakeholders
+* ABC Jobs desea llegar a tener 500 empresas a nivel mundial en su base de datos durante los próximos 2 años.
+* ABC Jobs desea llegar a tener más de 30,000 recursos técnicos en su base de datos durante los próximos 2 años.
+* Convertirse en uno de los 5 proveedores de recursos más importante en Latino América en los próximos 5 años.
+
+## Riesgos
+* Cambios en las regulaciones laborales podrían incurrir en demoras en el desarrollo.
+* Definición del proceso de negocio a poco detalle podría llevar a demoras en el proyecto 
+* Problemas en integración con sistemas existentes de ABC podrían retrasar los tiempos de entrega de la funcionalidad.
+* Fallas en el entrenamiento del modelo analítico podría no calificar correctamente a los candidatos y generar fallas en procesos de contratación.
+* Suplantación de identidad para las pruebas por fallas en conectividad o los dispositivos, esta puede afectar la confiabilidad del sistema.
+* El proveedor de nube seleccionado no cumpla con las características requeridas retrasando tiempos de entrega de la funcionalidad.
+
+## Restricciones
+### Restricciones de negocio
+
+* La primera iteración del proyecto debe ser desarrollada en 16 semanas.
+* Se cuenta con presupuesto para mantener un equipo de 4 personas.
+* El tiempo disponible de cada persona es de 12h por semana.
+
+### Restricciones de tecnología
+
+* ABC Jobs debe ser desarrollada en Angular, Ionic y Nest.js 
+* ABC Jobs debe estar disponible tanto en una plataforma web como en una aplicación móvil.
+* ABC Jobs debe estar alojado en la nube de GCP
+
+## Esfuerzo estimado
+
+* El esfuerzo necesario para ejecutar la fase de diseño de arquitectura del nuevo sistema es de 384  horas/ arquitecto. Se estima necesario 4 arquitectos
+* El esfuerzo necesario para construir la primera fase del nuevo sistema es de 384 horas/ desarrollador. Se estima necesario 4 desarrolladores
