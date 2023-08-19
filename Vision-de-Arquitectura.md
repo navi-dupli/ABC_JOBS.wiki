@@ -33,9 +33,10 @@ ABC es una empresa dedicada a la intermediación entre empresas que requieren ta
 * El esfuerzo necesario para construir la primera fase del nuevo sistema es de 384 horas/ desarrollador. Se estima necesario 4 desarrolladores
 
 ## Modelo de contexto
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/448bdf37-ccbe-4770-8edd-9c0d1389978e)
 
 ## Modelo de dominio
-![Diagramas-Modelo de dominio](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/63001cbb-85d0-45d0-8d0e-6b2f06c5a771)
+
 
 ## Modelo de componentes
 
