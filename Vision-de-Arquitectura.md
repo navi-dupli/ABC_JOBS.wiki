@@ -42,5 +42,4 @@ ABC es una empresa dedicada a la intermediación entre empresas que requieren ta
 ![Diagramas-Modelo de Componentes](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/3aa7530f-e529-4625-aee7-4b440a4e57b1)
 
 ## Modelo de despliegue
-![Diagramas-Modelo de despliegie](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/9c8260ad-de20-4e0e-9084-d3d87a784c70)
-
+![Diagramas-Modelo de despliegie (1)](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/dedaf301-8175-44da-b801-ec0d4f6120b0)
