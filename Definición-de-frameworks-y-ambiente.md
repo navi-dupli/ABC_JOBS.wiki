@@ -3,7 +3,7 @@
    * Web: Cypress y Jest
    * Backend: Jest
 * Framework de desarrollo para el componente web/frontend: Angular
-* Framework de desarrollo para el componente web/backend: NestJS
+* Framework de desarrollo para el componente backend: NestJS
 * Framework para el componente móvil: IONIC
 * Ambiente cloud para backend: 
   * Estará desplegado GCP contaremos con un ambiente productivo y uno de pruebas.
