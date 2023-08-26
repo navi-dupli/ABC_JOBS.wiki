@@ -40,14 +40,15 @@ media hora semanal para adecuación de infraestructura
      * 8,25 horas de ejecución de desarrollo
 
 
+
 ## Modelo de contexto
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/448bdf37-ccbe-4770-8edd-9c0d1389978e)
+![Diagramas-Diagrama de contexto](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/2d886b7a-52ab-47df-98ce-8eb8c9ed6d46)
 
 ## Modelo de dominio
-![Diagramas-Modelo de dominio](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/0d1c2ad1-e0c3-4f4c-b8ba-1afe6d5c1084)
+![Diagramas-Modelo de dominio](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/d9a8453b-b76a-4421-808a-054a2b2aded3)
 
 ## Modelo de componentes
-![Diagramas-Modelo de Componentes](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/3aa7530f-e529-4625-aee7-4b440a4e57b1)
+![Diagramas-Modelo de Componentes](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/aefc30d4-14ce-4364-b852-ecc53419f30c)
 
 ## Modelo de despliegue
-![Diagramas-Modelo de despliegie (1)](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/dedaf301-8175-44da-b801-ec0d4f6120b0)
+![Diagramas-Modelo de despliegie](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/fab9bc0e-55a5-4dc9-b307-72c25238415c)
