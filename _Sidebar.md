@@ -5,4 +5,5 @@
 * [Documento estrategia de pruebas](Documento-estrategia-de-pruebas)
 * [Visión de Arquitectura](Vision-de-Arquitectura)
 * [Hoja de trabajo escenarios de calidad](Hoja-de-trabajo-escenarios-de-calidad)
+* [Calculo de velocidad](Calculo-de-velocidad)
 * [Definición de frameworks y ambiente](Definición-de-frameworks-y-ambiente)
