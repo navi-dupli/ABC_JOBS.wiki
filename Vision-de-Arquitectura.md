@@ -2,9 +2,17 @@
 ABC es una empresa dedicada a la intermediación entre empresas que requieren talento en tecnología y profesionales que deseen trabajar por proyectos de forma remota, ABC desea rediseñar y construir un nuevo sistema de gestión de intermediación que le permita convertirse en en uno de los 5 proveedores de recursos más importante en Latino América, ofreciendo servicios diferenciadores basados en tecnología de punta en los próximos cinco años.
 
 ## Objetivos de los stakeholders
-* ABC Jobs desea llegar a tener 500 empresas a nivel mundial en su base de datos durante los próximos 2 años.
-* ABC Jobs desea llegar a tener más de 30,000 recursos técnicos en su base de datos durante los próximos 2 años.
-* Convertirse en uno de los 5 proveedores de recursos más importante en Latino América en los próximos 5 años.
+* Director de ABC:
+  * ABC Jobs desea llegar a tener 500 empresas a nivel mundial en su base de datos durante los próximos 2 años.
+  * ABC Jobs desea llegar a tener más de 30,000 recursos técnicos en su base de datos durante los próximos 2 años.
+  * Convertirse en uno de los 5 proveedores de recursos más importante en Latino América en los próximos 5 años.
+* Directora de selección y contratación
+  * Permitir agregar o modificar nuevos tipos de evaluaciones, en menos de una hora al finalizar el desarrollo de la nueva plataforma.
+  * Permitir adicionar o cambiar nuevos algoritmos de inteligencia artificial en menos de 2 horas para la clasificación de los candidatos al  finalizar el desarrollo de la nueva plataforma.
+  * ABC Jobs desea contar con un motor de emparejamiento capaz de encontrar en el menor tiempo posible los mejores candidatos para una 
+ solicitud de un cliente al finalizar el desarrollo de la nueva plataforma.
+  * Tener un sistema que permita trabajar con empresas que tienen regulaciones laborales diferentes, así como el manejo de múltiples monedas y tasas de cambio al finalizar el desarrollo de la nueva plataforma.
+
 
 ## Riesgos
 * Cambios en las regulaciones laborales podrían incurrir en demoras en el desarrollo.
@@ -30,9 +38,9 @@ ABC es una empresa dedicada a la intermediación entre empresas que requieren ta
 ## Esfuerzo estimado
 
 * El esfuerzo necesario para ejecutar la fase de diseño de arquitectura del nuevo sistema es de 384  horas/ arquitecto. Se estima necesario 4 arquitectos
-   * La distribución de estas horas de da teniendo en cuenta que cada arquitecto debe invertir 12 horas semanales durante las 8 semanas de diseño.
+   * La distribución de estas horas se da teniendo en cuenta que cada arquitecto debe invertir 12 horas semanales durante las 8 semanas de diseño.
 * El esfuerzo necesario para construir la primera fase del nuevo sistema es de 384 horas/ desarrollador. Se estima necesario 4 desarrolladores
-   * Las distribución de estas horas se da teniendo en cuenta que cada desarrollador invierte 12 horas por semana distribuidas de la siguiente manera:
+   * La distribución de estas horas se da teniendo en cuenta que cada desarrollador invierte 12 horas por semana distribuidas de la siguiente manera:
      * 2 horas semanales para ejecución de pruebas
      * 1 hora semanal para refinamiento
      * 15 minutos semanales para reunión de seguimiento
