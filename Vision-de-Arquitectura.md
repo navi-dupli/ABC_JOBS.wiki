@@ -6,7 +6,7 @@ ABC es una empresa dedicada a la intermediación entre empresas que requieren ta
   * ABC Jobs desea llegar a tener 500 empresas a nivel mundial en su base de datos durante los próximos 2 años.
   * ABC Jobs desea llegar a tener más de 30,000 recursos técnicos en su base de datos durante los próximos 2 años.
   * Convertirse en uno de los 5 proveedores de recursos más importante en Latino América en los próximos 5 años.
-* Directora de selección y contratación
+* Directora de selección y contratación:
   * Permitir agregar o modificar nuevos tipos de evaluaciones, en menos de una hora al finalizar el desarrollo de la nueva plataforma.
   * Permitir adicionar o cambiar nuevos algoritmos de inteligencia artificial en menos de 2 horas para la clasificación de los candidatos al  finalizar el desarrollo de la nueva plataforma.
   * ABC Jobs desea contar con un motor de emparejamiento capaz de encontrar en el menor tiempo posible los mejores candidatos para una 
