@@ -8,3 +8,4 @@
 * [Calculo de velocidad del equipo](Calculo-de-velocidad-del-equipo)
 * [Definición de frameworks y ambiente](Definición-de-frameworks-y-ambiente)
 * [Modelos de arquitectura y patrones de diseño](Modelos-de-arquitectura-y-patrones-de-diseño)
+* [Experimentos de arquitectura](Experimentos-de-arquitectura)
