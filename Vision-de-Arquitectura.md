@@ -56,7 +56,7 @@ media hora semanal para adecuación de infraestructura
 ![Diagramas-Modelo de dominio](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/d9a8453b-b76a-4421-808a-054a2b2aded3)
 
 ## Modelo de componentes
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/546f30cb-45db-48e4-9fa6-ab3305f0b9bf)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/460ccbe8-3579-46ff-a6b6-243638bedeb7)
 
 
 
