@@ -65,6 +65,8 @@ media hora semanal para adecuación de infraestructura
 ### Modelo de componentes de aplicación web [Fronted]
 
 ### Mode de componentes de aplicación móvil [Frontend]
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/ad8a9952-64c2-4628-a5a5-92abf73a4e65)
+
 
 
 ## Modelo de despliegue
