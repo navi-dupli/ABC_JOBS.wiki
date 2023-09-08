@@ -56,7 +56,7 @@ media hora semanal para adecuación de infraestructura
 ![Diagramas-Modelo de dominio](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/d9a8453b-b76a-4421-808a-054a2b2aded3)
 
 ## Modelo de componentes del sistema
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/85d545de-870f-45c2-ae60-768ac0c17914)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/3af2f839-3a85-4e24-96e0-cf854bb4c4a9)
 
 ### Modelo de componentes de cada microservicio
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/cd033dc4-87bf-4630-8c0e-cf3e6885995f)
@@ -72,8 +72,7 @@ media hora semanal para adecuación de infraestructura
 
 
 ## Modelo de despliegue
-![Diagramas-Modelo de despliegie](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/ff802ef6-bd4f-4e5a-be64-299ee8f586e2)
-
+![Diagramas-Modelo de despliegie (1)](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/24897bbc-cf74-4cc0-a68a-3b2231ef0f6b)
 ## Modelo de datos
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/52d6ea21-01dc-4018-adbe-d289a5936fa1)
 
