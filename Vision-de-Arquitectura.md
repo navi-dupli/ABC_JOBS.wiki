@@ -55,8 +55,14 @@ media hora semanal para adecuación de infraestructura
 ## Modelo de dominio
 ![Diagramas-Modelo de dominio](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/d9a8453b-b76a-4421-808a-054a2b2aded3)
 
-## Modelo de componentes
+## Modelo de componentes del sistema
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/4fa60583-767b-442f-8653-1c514cf55109)
+
+### Modelo de componentes de cada microservicio
+
+### Modelo de componentes de aplicación web [Fronted]
+
+### Mode de componentes de aplicación móvil [Frontend]
 
 
 ## Modelo de despliegue
