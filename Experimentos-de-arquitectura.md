@@ -1,3 +1,3 @@
 ## Experimentos de arquitectura
 
-[diseño-experimento-I.pdf](https://github.com/navi-dupli/ABC_JOBS/files/12568669/diseno-experimento.I.pdf)
+[diseño-experimento.pptx.pdf](https://github.com/navi-dupli/ABC_JOBS/files/12639826/diseno-experimento.pptx.pdf)
