@@ -70,6 +70,7 @@ media hora semanal para adecuación de infraestructura
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/ad8a9952-64c2-4628-a5a5-92abf73a4e65)
 
 ## Flujo de informaciòn
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/24d84957-135a-4731-802d-a5c788d186fa)
 
 
 ## Modelo de despliegue
