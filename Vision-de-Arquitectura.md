@@ -69,10 +69,15 @@ media hora semanal para adecuación de infraestructura
 ### Mode de componentes de aplicación móvil [Frontend]
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/ad8a9952-64c2-4628-a5a5-92abf73a4e65)
 
+## Flujo de informaciòn
 
 
 ## Modelo de despliegue
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/965a77f2-e8f5-4430-bc81-83985ad92727)
+
+### Modelo de despliegue en GCP
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/87259d26-b542-457b-877f-537929fdf077)
+
 
 ## Modelo de datos
 ![v4](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/d6672569-0b00-4c31-b490-3d7754bc14e1)
