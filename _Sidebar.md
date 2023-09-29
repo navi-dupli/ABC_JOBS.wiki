@@ -10,4 +10,5 @@
 * [Definición de frameworks y ambiente](Definición-de-frameworks-y-ambiente)
 * [Modelos de arquitectura y patrones de diseño](Modelos-de-arquitectura-y-patrones-de-diseño)
 * [Experimentos de arquitectura](Experimentos-de-arquitectura)
-* [Conclusiónes del experimento](Conclusiones-del-experimento)
+* [Conclusiones del experimento](Conclusiones-del-experimento)
+* [Documentación técnica](Documentacion-tecnica)
