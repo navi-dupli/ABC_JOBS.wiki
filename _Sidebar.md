@@ -11,4 +11,4 @@
 * [Modelos de arquitectura y patrones de diseño](Modelos-de-arquitectura-y-patrones-de-diseño)
 * [Experimentos de arquitectura](Experimentos-de-arquitectura)
 * [Conclusiones del experimento](Conclusiones-del-experimento)
-* [Documentación técnica](Documentación-técnica)
+* [Documentación técnica](Documentacion-tecnica)
