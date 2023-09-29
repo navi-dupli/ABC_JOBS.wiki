@@ -81,6 +81,6 @@ media hora semanal para adecuación de infraestructura
 
 
 ## Modelo de datos
-![v4](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/d6672569-0b00-4c31-b490-3d7754bc14e1)
+![v5](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/32889174-a78b-41eb-831b-65ca1cc9c3fb)
 
 
