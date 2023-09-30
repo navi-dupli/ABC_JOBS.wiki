@@ -12,3 +12,5 @@
 * [Experimentos de arquitectura](Experimentos-de-arquitectura)
 * [Conclusiones del experimento](Conclusiones-del-experimento)
 * [Documentación técnica](Documentación-técnica)
+* [Guia de usuario](Guia-de-usuario)
+* [Lecciones aprendidas](Lecciones-aprendidas)
