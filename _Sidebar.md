@@ -14,3 +14,8 @@
 * [Documentación técnica](Documentación-técnica)
 * [Guia de usuario](Guia-de-usuario)
 * [Lecciones aprendidas](Lecciones-aprendidas)
+
+#### Semana 1
+* [Burndown chart](burndown-chart)
+* [Velocity chart](velocity-chart)
+* [Value chart](value-chart)
