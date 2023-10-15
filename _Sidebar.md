@@ -19,3 +19,4 @@
 * [Burndown chart](burndown-chart)
 * [Velocity chart](velocity-chart)
 * [Value chart](value-chart)
+* [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
