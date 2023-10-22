@@ -14,11 +14,23 @@ Todas las pruebas unitarias del backend se configuraron para ejecutarse en el pi
 ### Capturas de Pantalla
 
 1. #### Gateway
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/9dd73e37-1de0-415a-9220-06dd81dda321)
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/5104b141-6a1c-4e2c-8301-b2b2badb83bb)
 
 2. #### Users
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/a0a642d7-173e-4d58-8b8d-1010cd9101b0)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/73e6df54-510a-45f4-a860-c1c1d2baa839)
+
+3. #### Commons
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/c941d08b-662f-40ce-9383-7e149caf4c80)
+
+4. #### Companies
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/1f56ae25-36d0-49d8-99e2-efafd4eb7a5b)
+
+5. #### Evaluations
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/380012db-b8eb-4407-a616-3642b3a31105)
+
+6. #### Projects
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/52ff370e-56e4-4d83-b45a-802874936c4d)
+
 
 
 
