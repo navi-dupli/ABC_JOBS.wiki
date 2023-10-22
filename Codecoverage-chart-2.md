@@ -60,6 +60,8 @@ La cobertura de código en la app móvil superó el 78%, lo que garantiza que la
 Todas las pruebas unitarias de la app móvil se configuraron para ejecutarse en el pipeline de Integración Continua (CI). Durante este proceso, se validó que la cobertura de código supera el 70%, asegurando que el software entregado a los usuarios esté libre de defectos.
 
 ### Capturas de Pantalla
-#### [Agregar capturas de pantalla aquí]
+
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/d034eea9-3f31-4f63-b940-c4960a54a297)
+
 
 En resumen, la ejecución de pruebas unitarias en cada componente (backend, frontend web y app móvil) de nuestra aplicación es esencial para garantizar su calidad y confiabilidad. La cobertura de código supera el 70% en todas las áreas, y las pruebas se ejecutan en el pipeline de CI, asegurando que ningún cambio comprometa la integridad del software.
