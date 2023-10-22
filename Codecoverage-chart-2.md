@@ -54,7 +54,7 @@ Todas las pruebas unitarias del frontend web se configuraron para ejecutarse en 
 La aplicación móvil es una parte esencial de nuestro ecosistema de software y su calidad es igualmente importante. La ejecución de pruebas unitarias en la app móvil nos permite identificar y corregir problemas en un entorno controlado antes de que afecten a los usuarios.
 
 ### Cobertura de Código
-La cobertura de código en la app móvil superó el 78%, lo que garantiza que las funciones principales han sido sometidas a rigurosas pruebas unitarias.
+La cobertura de código en la app móvil superó el 70%, lo que garantiza que las funciones principales han sido sometidas a rigurosas pruebas unitarias.
 
 ### Ejecución en el Pipeline de CI
 Todas las pruebas unitarias de la app móvil se configuraron para ejecutarse en el pipeline de Integración Continua (CI). Durante este proceso, se validó que la cobertura de código supera el 70%, asegurando que el software entregado a los usuarios esté libre de defectos.
