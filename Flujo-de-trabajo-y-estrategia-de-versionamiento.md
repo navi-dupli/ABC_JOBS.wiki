@@ -22,3 +22,20 @@
 1. Versionado Semántico: Utilizamos el versionado semántico para asignar números de versión a tu software, esto facilita la comprensión de lo que ha cambiado en cada versión.
 2. Etiquetas (Tags): Crea etiquetas en tu repositorio para marcar las versiones. Por ejemplo, usa etiquetas como `v1.0.0` para identificar versiones específicas.
 3. Pre-lanzamientos (Pre-releases): Usamos pre-lanzamientos, `beta`, o `rc`, para indicar versiones en desarrollo antes del lanzamiento final.
+
+## Flujos de pipeline de CI/CD
+
+
+### CI ( PR to develop )
+
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/9ba23750-1e84-438c-97d8-45aaeff307ec)
+
+### CD Push to develop ( solo se puede realizando un PR)
+
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/3b4f7777-16a0-4f6f-8a1c-9f2c648977ba)
+
+
+
+
+
+
