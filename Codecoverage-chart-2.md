@@ -46,7 +46,7 @@ La cobertura de código en el frontend web superó el 75%, lo que garantiza que 
 Todas las pruebas unitarias del frontend web se configuraron para ejecutarse en el pipeline de Integración Continua (CI). Durante este proceso, se validó que la cobertura de código supera el 70%, asegurando que cualquier cambio no degrade la calidad de la aplicación.
 
 ### Capturas de Pantalla
-#### [Agregar capturas de pantalla aquí]
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/df40de2c-bb39-449d-9822-09588f5fb6d2)
 
 ## App Móvil
 
