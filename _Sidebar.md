@@ -20,3 +20,13 @@
 * [Velocity chart](velocity-chart)
 * [Value chart](value-chart)
 * [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
+
+### Semana 2
+* [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento-2)
+* [Ejecución de pruebas](Ejecución-de-pruebas-2)
+* [Burndown chart](burndown-chart-2)
+* [Velocity chart](velocity-chart-2)
+* [Value chart](value-chart-2)
+* [Releaseburndown chart](Releaseburndown-chart-2)
+* [Codecoverage chart](Codecoverage-chart-2)
+* [Retrospectiva](Retrospectiva-2)
