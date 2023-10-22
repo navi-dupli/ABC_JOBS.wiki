@@ -63,5 +63,3 @@ Todas las pruebas unitarias de la app móvil se configuraron para ejecutarse en 
 
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/d034eea9-3f31-4f63-b940-c4960a54a297)
 
-
-En resumen, la ejecución de pruebas unitarias en cada componente (backend, frontend web y app móvil) de nuestra aplicación es esencial para garantizar su calidad y confiabilidad. La cobertura de código supera el 70% en todas las áreas, y las pruebas se ejecutan en el pipeline de CI, asegurando que ningún cambio comprometa la integridad del software.
