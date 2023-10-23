@@ -32,7 +32,7 @@
 
 ### CD Push to develop ( solo se puede realizando un PR)
 
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/3b4f7777-16a0-4f6f-8a1c-9f2c648977ba)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/733b024b-dfd1-45e1-90a6-ccdbd558239c)
 
 
 
