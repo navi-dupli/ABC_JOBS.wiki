@@ -30,3 +30,10 @@
 * [Releaseburndown chart](Releaseburndown-chart-2)
 * [Codecoverage chart](Codecoverage-chart-2)
 * [Retrospectiva](Retrospectiva-2)
+
+### Semana 3
+* [Burndown chart](burndown-chart-3)
+* [Velocity chart](velocity-chart-3)
+* [Value chart](value-chart-3)
+* [Ejecución de pruebas](Ejecución-de-pruebas-3)
+* [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento-3)
