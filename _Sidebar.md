@@ -22,7 +22,7 @@
 * [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 
 ### Semana 2
-* [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento-2)
+* [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Ejecución de pruebas](Ejecución-de-pruebas-2)
 * [Burndown chart](burndown-chart-2)
 * [Velocity chart](velocity-chart-2)
@@ -36,4 +36,4 @@
 * [Velocity chart](velocity-chart-3)
 * [Value chart](value-chart-3)
 * [Ejecución de pruebas](Ejecución-de-pruebas-3)
-* [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento-3)
+* [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
