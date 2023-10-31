@@ -37,3 +37,13 @@
 * [Value chart](value-chart-3)
 * [Ejecución de pruebas](Ejecución-de-pruebas-3)
 * [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
+
+### Semana 4
+* [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
+* [Ejecución de pruebas](Ejecución-de-pruebas-4)
+* [Burndown chart](burndown-chart-4)
+* [Velocity chart](velocity-chart-4)
+* [Value chart](value-chart-4)
+* [Releaseburndown chart](Releaseburndown-chart-4)
+* [Codecoverage chart](Codecoverage-chart-4)
+* [Retrospectiva](Retrospectiva-4)
