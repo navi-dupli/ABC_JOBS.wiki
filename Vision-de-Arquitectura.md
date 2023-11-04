@@ -50,17 +50,17 @@ media hora semanal para adecuación de infraestructura
 
 
 ## Modelo de contexto
-![Diagramas-Diagrama de contexto](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/2d886b7a-52ab-47df-98ce-8eb8c9ed6d46)
+![Diagramas-Diagrama de contexto](https://github.com/navi-dupli/ABC_JOBS/assets/98624500/91f19ca4-1620-4f12-801a-93b8c1425245)
+
 
 ## Modelo de dominio
 ![Diagramas-Modelo de dominio](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/d9a8453b-b76a-4421-808a-054a2b2aded3)
 
 ## Modelo de componentes del sistema
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/fc03473c-e930-4280-b3ab-bc717c774a4f)
-
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624500/22b6f9bf-4037-49c7-8b10-a99525fd8b98)
 
 ### Modelo de componentes de cada microservicio
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/cd033dc4-87bf-4630-8c0e-cf3e6885995f)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624500/fee4b615-2a98-4903-a152-4982b8d6267f)
 
 
 ### Modelo de componentes de aplicación web [Fronted]
@@ -70,15 +70,14 @@ media hora semanal para adecuación de infraestructura
 ### Mode de componentes de aplicación móvil [Frontend]
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/ad8a9952-64c2-4628-a5a5-92abf73a4e65)
 
-## Flujo de informaciòn
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/24d84957-135a-4731-802d-a5c788d186fa)
-
+## Flujo de información
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624500/06749cdb-0a77-47c3-bd51-1e93ac3c8325)
 
 ## Modelo de despliegue
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/965a77f2-e8f5-4430-bc81-83985ad92727)
 
 ### Modelo de despliegue en GCP
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/87259d26-b542-457b-877f-537929fdf077)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624500/c3f9779f-1ce9-433b-8f20-527720fe6859)
 
 ### Modelo de datos
 ![v6](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/af9606e1-9d0c-497b-a605-569d3791917a)
