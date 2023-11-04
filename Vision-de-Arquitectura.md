@@ -79,8 +79,8 @@ media hora semanal para adecuación de infraestructura
 ### Modelo de despliegue en GCP
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/87259d26-b542-457b-877f-537929fdf077)
 
+### Modelo de datos
+![v6](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/af9606e1-9d0c-497b-a605-569d3791917a)
 
-## Modelo de datos
-![v5](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/32889174-a78b-41eb-831b-65ca1cc9c3fb)
 
 
