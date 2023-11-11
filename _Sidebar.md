@@ -47,3 +47,10 @@
 * [Releaseburndown chart](Releaseburndown-chart-4)
 * [Codecoverage chart](Codecoverage-chart-4)
 * [Retrospectiva](Retrospectiva-4)
+
+### Semana 5
+* [Burndown chart](burndown-chart-5)
+* [Velocity chart](velocity-chart-5)
+* [Value chart](value-chart-5)
+* [Ejecución de pruebas](Ejecución-de-pruebas-5)
+* [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
