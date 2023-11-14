@@ -54,3 +54,10 @@
 * [Value chart](value-chart-5)
 * [Ejecución de pruebas](Ejecución-de-pruebas-5)
 * [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
+
+### Semana 6
+* [Burndown chart](burndown-chart-6)
+* [Velocity chart](velocity-chart-6)
+* [Value chart](value-chart-6)
+* [Ejecución de pruebas](Ejecución-de-pruebas-6)
+* [Flujo de trabajo y estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
