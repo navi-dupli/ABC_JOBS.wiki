@@ -23,6 +23,7 @@ Todas las pruebas unitarias del backend se configuraron para ejecutarse en el pi
 
 
 4. #### Companies
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/fe62c3c7-6481-4101-a1d3-3d582d5865b0)
 
 
 5. #### Evaluations
