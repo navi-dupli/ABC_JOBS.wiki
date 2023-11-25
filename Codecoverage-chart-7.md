@@ -34,8 +34,7 @@ Todas las pruebas unitarias del backend se configuraron para ejecutarse en el pi
 
 
 7. ### Selection
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/9ee69f6e-22e9-4c7a-8ac9-a04ed09c49e1)
-
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/b27c6857-46d2-4b6b-8d71-55c83dd5e8dd)
 
 
 
