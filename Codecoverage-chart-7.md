@@ -17,6 +17,7 @@ Todas las pruebas unitarias del backend se configuraron para ejecutarse en el pi
 
 
 2. #### Users
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/31ae223b-a771-4aba-88c2-2f67224b7de9)
 
 
 3. #### Commons
@@ -30,7 +31,7 @@ Todas las pruebas unitarias del backend se configuraron para ejecutarse en el pi
 
 
 6. #### Projects
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/62779b08-ac47-400a-be7f-cc0744da4635)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/78327af5-2fc2-4df7-80db-b0eb75c53de2)
 
 
 7. ### Selection
