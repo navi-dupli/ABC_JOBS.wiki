@@ -34,7 +34,7 @@
 
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/733b024b-dfd1-45e1-90a6-ccdbd558239c)
 
-### CD Push to main ( solo se puede realizando un PR)
+### CD Push to main ( solo se puede realizando un PR) - Despliegue PROD
 
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98790557/733b024b-dfd1-45e1-90a6-ccdbd558239c)
 
