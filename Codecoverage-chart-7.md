@@ -30,6 +30,7 @@ Todas las pruebas unitarias del backend se configuraron para ejecutarse en el pi
 
 
 6. #### Projects
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/62779b08-ac47-400a-be7f-cc0744da4635)
 
 
 
