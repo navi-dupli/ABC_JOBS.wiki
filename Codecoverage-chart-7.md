@@ -14,6 +14,7 @@ Todas las pruebas unitarias del backend se configuraron para ejecutarse en el pi
 ### Capturas de Pantalla
 
 1. #### Gateway
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/8697903d-6df6-4e65-9979-06ef506ebfef)
 
 
 2. #### Users
@@ -21,13 +22,16 @@ Todas las pruebas unitarias del backend se configuraron para ejecutarse en el pi
 
 
 3. #### Commons
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/fc43fc67-da4d-4ead-8986-1b0c414c4219)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/c395c89e-3d4b-4b48-a1ea-e79b2fe8468d)
 
 
 4. #### Companies
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/fe62c3c7-6481-4101-a1d3-3d582d5865b0)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/0293f854-aa3a-4edd-b14b-4e112c4dd3d6)
 
 
 5. #### Evaluations
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/2ddeec00-62d8-4895-aa31-d840f695a840)
 
 
 6. #### Projects
@@ -36,8 +40,6 @@ Todas las pruebas unitarias del backend se configuraron para ejecutarse en el pi
 
 7. ### Selection
 ![image](https://github.com/navi-dupli/ABC_JOBS/assets/98624496/b27c6857-46d2-4b6b-8d71-55c83dd5e8dd)
-
-
 
 
 ## Frontend Web
@@ -52,8 +54,9 @@ La cobertura de código en el frontend web superó el 70%, lo que garantiza que 
 Todas las pruebas unitarias del frontend web se configuraron para ejecutarse en el pipeline de Integración Continua (CI). Durante este proceso, se validó que la cobertura de código supera el 70%, asegurando que cualquier cambio no degrade la calidad de la aplicación.
 
 ### Capturas de Pantalla
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/4a429111-d25c-432a-b486-3da65136de54)
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/b1dee97a-8fec-416c-bb20-0511fedc222a)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/0e5a4bf6-2d62-46b7-9474-8372b59c7a7c)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/50f61931-08c1-4611-8713-98dcb9bcfbdd)
+
 
 
 ## App Móvil
@@ -68,7 +71,7 @@ La cobertura de código en la app móvil superó el 70%, lo que garantiza que la
 Todas las pruebas unitarias de la app móvil se configuraron para ejecutarse en el pipeline de Integración Continua (CI). Durante este proceso, se validó que la cobertura de código supera el 70%, asegurando que el software entregado a los usuarios esté libre de defectos.
 
 ### Capturas de Pantalla
-![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/e0f982d7-fbd9-4e15-99fc-ecac1f2d5f7b)
+![image](https://github.com/navi-dupli/ABC_JOBS/assets/98857876/0f5249df-d08f-4065-b55c-45ed384309ec)
 
 
 
