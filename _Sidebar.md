@@ -70,4 +70,6 @@
 * [Value chart](value-chart-7)
 * [Releaseburndown chart](Releaseburndown-chart-7)
 * [Codecoverage chart](Codecoverage-chart-7)
+* [Documentación técnica del producto](Documentacion-Tecnica)
+* [Instructivo de usuario para el uso del producto](Instructivo-de-usuario-para-el-uso-del-producto)
 * [Retrospectiva](Retrospectiva-7)
